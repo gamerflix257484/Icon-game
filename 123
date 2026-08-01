@@ -84,8 +84,7 @@
 
           <!-- DOWNLOAD BUTTON -->
           <div class="pt-2 flex flex-col sm:flex-row items-center gap-3">
-            <!-- Replace 'sudoku_game.apk' with your actual hosted link or file path -->
-            <a href="sudoku_game.apk" download class="w-full sm:w-auto py-3 px-6 rounded-xl font-bold text-slate-950 bg-amber-400 hover:bg-amber-300 transition shadow-lg shadow-amber-400/20 flex items-center justify-center gap-2 text-sm">
+            <a href="Sudoku.apk" download class="w-full sm:w-auto py-3 px-6 rounded-xl font-bold text-slate-950 bg-amber-400 hover:bg-amber-300 transition shadow-lg shadow-amber-400/20 flex items-center justify-center gap-2 text-sm">
               <i class="fa-solid fa-download"></i> Download Sudoku APK (v1.0)
             </a>
             <span class="text-xs text-slate-500 font-mono">Android • ~12 MB</span>
@@ -125,8 +124,7 @@
 
           <!-- DOWNLOAD BUTTON -->
           <div class="pt-2 flex flex-col sm:flex-row items-center gap-3">
-            <!-- Replace 'space_battle.apk' with your actual hosted link or file path -->
-            <a href="space_battle.apk" download class="w-full sm:w-auto py-3 px-6 rounded-xl font-bold text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition shadow-lg shadow-cyan-400/20 flex items-center justify-center gap-2 text-sm">
+            <a href="InfiniteSpaceBattle.apk" download class="w-full sm:w-auto py-3 px-6 rounded-xl font-bold text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition shadow-lg shadow-cyan-400/20 flex items-center justify-center gap-2 text-sm">
               <i class="fa-solid fa-download"></i> Download Space Shooter APK (v1.0)
             </a>
             <span class="text-xs text-slate-500 font-mono">Android • ~15 MB</span>
